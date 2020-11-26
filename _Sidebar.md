@@ -5,7 +5,7 @@
 * [LCD Panel](https://github.com/kTindalland/EmbeddedSystemsCoursework/wiki/LCD-Panel-Driver)
 * [Real Time Clock](https://github.com/kTindalland/EmbeddedSystemsCoursework/wiki/Real-Time-Clock-Driver)
 * [Thermometer](https://github.com/kTindalland/EmbeddedSystemsCoursework/wiki/Thermometer-Driver)
-## Software Engineering
+## Software Engineering Documentation
 * [Requirements](https://github.com/kTindalland/EmbeddedSystemsCoursework/wiki/Software-Requirements-Specification)
 * [Design](https://github.com/kTindalland/EmbeddedSystemsCoursework/wiki/Software-Design-Description)
 * [Testing](https://github.com/kTindalland/EmbeddedSystemsCoursework/wiki/Software-Test-Description)
