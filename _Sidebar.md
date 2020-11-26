@@ -13,3 +13,4 @@
 ## University Documentation
 * [Coursework Specification](https://github.com/kTindalland/EmbeddedSystemsCoursework/wiki/Coursework-Specification)
 * [Group Report](https://github.com/kTindalland/EmbeddedSystemsCoursework/wiki/Group-Report)
+* [Past Papers](https://github.com/kTindalland/EmbeddedSystemsCoursework/wiki/Past-Papers)
