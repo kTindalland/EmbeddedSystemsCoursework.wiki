@@ -6,4 +6,4 @@ All code written in this project will be C, therefore the wiki will show code in
 
 ![C_Logo](https://images.vexels.com/media/users/3/166179/isolated/preview/b83d6b47a9502dfaf535087627a8bf96-c-programming-language-icon-by-vexels.png "The C Programming Language")
 
-Lincoln
+kai
