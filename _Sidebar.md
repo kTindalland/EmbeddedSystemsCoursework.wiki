@@ -1,4 +1,5 @@
 # Navigation
+# [Home] (https://github.com/kTindalland/EmbeddedSystemsCoursework/wiki)
 ## Driver Documentation
 * [Buttons](https://github.com/kTindalland/EmbeddedSystemsCoursework/wiki/Buttons-Driver)
 * [Sound](https://github.com/kTindalland/EmbeddedSystemsCoursework/wiki/Sound-Driver)
