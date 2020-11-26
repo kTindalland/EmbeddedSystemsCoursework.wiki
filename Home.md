@@ -1,6 +1,11 @@
 # Embedded Systems Coursework wiki
 
-```python
-s = "Python syntax highlighting"
-print s
+```c
+int main() {
+char* my_string = "Hello world!";
+
+printf(my_string);
+
+return 0;
+}
 ```
