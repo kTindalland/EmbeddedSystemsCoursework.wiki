@@ -26,8 +26,17 @@ The "Smart House Heating Control" (SHHC) device aims to give the user control ov
 ## Lessons Learnt
 
 ## Role of Each Group Member
-###Kai Tindall
 
-###Lincoln O'Connell
+### Kai Tindall
+Drivers & Interfaces
+* Real Time Clock
+* Buttons
+* Temperature Sensor
+
+### Lincoln O'Connell
+Drivers & Interfaces
+* LCD Panel
+* Sounder
+* Temperature Sensor
 
 ## Individual Reflections
