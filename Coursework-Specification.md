@@ -68,14 +68,17 @@ Demonstration
 * Sanity checks (eg: Leap Years)
 * Persistent configurations
 * System responsiveness
+
 Implementation
 * Implementation of interfaces
 * Device driver API
 * Documentation and comments of codes(?)
+
 Design
 * Driver architecture
 
 ### Report Assessment
+
 Deliverables should cover:
 * System goal and requirements
 * System design
@@ -83,14 +86,18 @@ Deliverables should cover:
 * System logic flows
 * List of drivers, specifications, functions, and features
 * Operating manual
+
 Design
 * Appropriate device driver design
+
 Implementation and Test
 * Testing performed
+
 Critical Evaluation and Group Effectiveness
 * Conclusions drawn
 * Lessons Learnt
 * Role of Each Group Member in Development
 * Individual Reflections
+
 [canvas_link]: https://canvas.hull.ac.uk/courses/57832/assignments/136942
 
